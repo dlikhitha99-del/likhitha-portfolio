@@ -266,11 +266,11 @@ async function ProjectContent({
                     </p>
                   </div>
 
-                  {index !== project.architecture.steps.length - 1 && (
-                    <div className="py-2 text-center text-[var(--color-accent)]">
-                      ↓
-                    </div>
-                  )}
+                  {index !== (project.architecture?.steps.length ?? 0) - 1 && (
+  <div className="py-2 text-center text-[var(--color-accent)]">
+    ↓
+  </div>
+)}
                 </div>
               ))}
             </div>
